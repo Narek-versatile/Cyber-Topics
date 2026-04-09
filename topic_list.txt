@@ -1,0 +1,102 @@
+System Hacking: Password cracking, privilege escalation, file system maintenance, and covering tracks (rootkits, log clearing).
+^^^strongly recommended
+
+Web Application & Server Hacking: SQL injection, XSS, web server attacks, and API security.
+^^^strongly recommended
+
+Footprinting & Reconnaissance: Active/passive reconnaissance, DNS/network scanning, Google dorking, and social networking tools.
+^^^strongly recommended
+
+Scanning Networks: Nmap tools, service enumeration, vulnerability analysis, and proxy chaining.
+^^^strongly recommended
+
+Advanced Cryptography (MIT/Stanford): Zero-knowledge proofs, homomorphic encryption, and post-quantum security.
+
+Threat modeling, Trusted Computing Base (TCB), and the Principle of Least Privilege.
+
+Introduction to Information Security (NUS CS2107): Overview of the "CIA Triad" (Confidentiality, Integrity, Availability) and basic risk assessment.
+^^^strongly recommended
+
+Web Security Fundamentals (Stanford/Berkeley): Mastering the "OWASP Top 10"—SQL injection, Cross-Site Scripting (XSS), and Cross-Site Request Forgery (CSRF).
+
+Computer Systems Security (MIT 6.858): Deep dive into OS isolation, virtual machines, and sandboxing. Studying "Capabilities" vs. "Access Control Lists."
+^^^strongly recommended
+
+Software Security & Secure Programming (NUS/Oxford): Static and dynamic analysis, fuzzing (automated bug finding), and writing code that is "secure by design."
+^^^strongly recommended
+
+Database & Cloud Security (NUS/Stanford): Securing multi-tenant environments, AWS/Azure identity management, and encrypted databases.
+
+Digital Forensics & Malware Analysis (Oxford/NUS): Reverse engineering malicious binaries, memory forensics, and tracking the "kill chain" of an APT (Advanced Persistent Threat).
+^^^strongly recommended
+
+Mobile & IoT Security (Stanford/NUS): Attacking and defending Android/iOS kernels; securing "Smart Home" devices and industrial control systems (SCADA).
+^^^optional
+
+Applied Machine Learning for Security (Stanford/Berkeley): Using AI to detect anomalies in network traffic and defending against "Adversarial AI" (attacks that trick machine learning models).
+
+Post-Quantum Cryptography (MIT/Tsinghua): Developing encryption algorithms that can survive the advent of quantum computers (Lattice-based cryptography).
+
+Cybersecurity in Context (Berkeley iSchool): Intersection of law, ethics, and psychology. Managing human risk and "social engineering" defenses.
+^^^strongly recommended
+
+Managing Cyber Risk & Insurance (Stanford/Oxford): The economics of security—how boards of directors value cyber defense and the role of cyber insurance.
+
+Passive Footprinting: Using Google Dorks, Whois lookups, and social media mining.
+
+OSINT Frameworks: Utilizing tools like Shodan, Maltego, and the Harvester to map an organization's external footprint.
+^^^strongly recommended
+
+Email Tracking & Intelligence: Analyzing headers and tracking pixels.
+^^^optional
+
+Metasploit Framework: Payload generation (msfvenom) and listener setup.
+^^^strongly recommended
+
+Social Engineering: Phishing, Pretexting, Baiting, and using the Social-Engineer Toolkit (SET).
+^^^strongly recommended
+
+The OWASP Top 10: Detailed study of Broken Access Control, Cryptographic Failures, and Injection.
+^^^strongly recommended
+
+Proxy Tools: Intercepting traffic with Burp Suite or OWASP ZAP.
+^^^strongly recommended
+
+Advanced Web Attacks: Server-Side Request Forgery (SSRF), Insecure Deserialization, and XML External Entities (XXE).
+^^^strongly recommended
+
+Cloud Hacking: Attacking AWS S3 buckets, Azure AD misconfigurations, and container escapes (Docker/Kubernetes).
+
+IoT & OT Security: Analyzing firmware, attacking Zigbee/Bluetooth protocols, and ICS/SCADA vulnerabilities.
+
+Privilege Escalation: Moving from a "low-priv" user to Root/System on Linux and Windows.
+^^^strongly recommended
+
+Pivoting & Tunneling: Using a compromised machine to jump into an internal, isolated network.
+^^^strongly recommended
+
+Covering Tracks: Log manipulation, clearing shell history, and hiding files in Alternate Data Streams (ADS).
+^^^strongly recommended
+
+Identity & Access Management (IAM): Multi-Factor Authentication (MFA), SAML, OAuth, and Biometrics.
+^^^strongly recommended
+
+Security Models: Bell-LaPadula (Confidentiality) vs. Biba (Integrity).
+
+Zero Trust Architecture: The "Never Trust, Always Verify" philosophy.
+
+Risk Assessment: Quantitative vs. Qualitative risk analysis (SLE, ARO, ALE).
+^^^strongly recommended
+
+Security Frameworks: NIST Cybersecurity Framework, ISO/IEC 27001, and PCI-DSS.
+^^^strongly recommended
+
+Business Continuity (BCP): Disaster Recovery Planning (DRP) and Business Impact Analysis (BIA).
+^^^strongly recommended
+
+Prompt Injection & LLM Security: Attacking and securing AI models.
+
+API Security: Attacking RESTful and GraphQL endpoints (BOLA/BFLA vulnerabilities).
+
+DevSecOps: Integrating security into the CI/CD pipeline (DAST/SAST tools).
+
